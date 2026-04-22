@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiches de Révision — Monnaie & Finance Internationale</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap');
+
+  :root {
+    --ink: #1a1209;
+    --parchment: #f5f0e8;
+    --cream: #faf7f2;
+    --gold: #c8922a;
+    --gold-light: #e8b84b;
+    --rust: #9b3a1a;
+    --teal: #1a5c5c;
+    --teal-light: #2a8080;
+    --muted: #6b5d4f;
+    --border: #d4c4a8;
+    --highlight: #fff3cd;
+    --card-shadow: 0 4px 24px rgba(26,18,9,0.10);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  /* HEADER */
+  header {
+    background: var(--ink);
+    color: var(--parchment);
+    padding: 3rem 2rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 40px,
+      rgba(200,146,42,0.06) 40px,
+      rgba(200,146,42,0.06) 41px
+    );
+  }
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    position: relative;
+  }
+  header h1 span { color: var(--gold-light); }
+  header p {
+    margin-top: 0.75rem;
+    color: #b0a090;
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    position: relative;
+  }
+
+  /* NAV */
+  nav {
+    background: white;
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+  nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.35rem 0.75rem;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    transition: all 0.2s;
+  }
+  nav a:hover {
+    color: var(--gold);
+    border-color: var(--gold);
+    background: #faf5ec;
+  }
+
+  /* MAIN */
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+
+  /* CARDS */
+  .card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    animation: fadeUp 0.5s ease both;
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .card-header {
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .card-header.gold { background: linear-gradient(135deg, #2a1a00, #4a2e00); color: white; }
+  .card-header.teal { background: linear-gradient(135deg, #0a2e2e, #1a5c5c); color: white; }
+  .card-header.rust { background: linear-gradient(135deg, #3a1000, #7a2a0a); color: white; }
+  .card-header.ink  { background: linear-gradient(135deg, #0d0d0d, #2a2010); color: white; }
+  .card-header.sage { background: linear-gradient(135deg, #1a2a1a, #2a5030); color: white; }
+  .card-header.navy { background: linear-gradient(135deg, #0a0a2e, #1a1a5c); color: white; }
+
+  .card-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.75rem;
+    opacity: 0.6;
+    line-height: 1;
+    padding-top: 0.3rem;
+    white-space: nowrap;
+  }
+  .card-title-block { flex: 1; }
+  .card-title-block h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .card-title-block .subtitle {
+    font-size: 0.8rem;
+    opacity: 0.7;
+    margin-top: 0.25rem;
+    font-style: italic;
+  }
+
+  .card-body { padding: 1.75rem 2rem; }
+
+  /* SECTIONS INSIDE CARDS */
+  .section { margin-bottom: 1.75rem; }
+  .section:last-child { margin-bottom: 0; }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .section-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  p { margin-bottom: 0.7rem; color: #3a2e22; font-size: 0.95rem; }
+  p:last-child { margin-bottom: 0; }
+
+  /* LISTS */
+  ul.points { list-style: none; padding: 0; margin: 0.5rem 0; }
+  ul.points li {
+    padding: 0.3rem 0 0.3rem 1.5rem;
+    position: relative;
+    font-size: 0.92rem;
+    color: #3a2e22;
+  }
+  ul.points li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 0.75rem;
+    top: 0.45rem;
+  }
+
+  /* DEFINITION BOX */
+  .def-box {
+    background: var(--parchment);
+    border-left: 3px solid var(--gold);
+    border-radius: 0 6px 6px 0;
+    padding: 0.8rem 1.1rem;
+    margin: 0.75rem 0;
+  }
+  .def-box .term {
+    font-weight: 500;
+    color: var(--ink);
+    font-size: 0.88rem;
+    letter-spacing: 0.02em;
+    margin-bottom: 0.2rem;
+  }
+  .def-box .def { font-size: 0.88rem; color: var(--muted); margin: 0; }
+
+  /* EXAMPLE BOX */
+  .example-box {
+    background: #f0f7f7;
+    border-left: 3px solid var(--teal);
+    border-radius: 0 6px 6px 0;
+    padding: 0.8rem 1.1rem;
+    margin: 0.75rem 0;
+  }
+  .example-box .ex-label {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 0.3rem;
+  }
+  .example-box p { font-size: 0.88rem; color: #2a4a4a; }
+
+  /* ANALOGY BOX */
+  .analogy-box {
+    background: #fff8ec;
+    border: 1px dashed var(--gold-light);
+    border-radius: 6px;
+    padding: 0.8rem 1.1rem;
+    margin: 0.75rem 0;
+  }
+  .analogy-box .an-label {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.3rem;
+  }
+  .analogy-box p { font-size: 0.88rem; color: #5a3a10; }
+
+  /* KEY POINT */
+  .key-point {
+    background: var(--ink);
+    color: var(--parchment);
+    border-radius: 6px;
+    padding: 0.8rem 1.1rem;
+    margin: 0.75rem 0;
+    font-size: 0.88rem;
+  }
+  .key-point strong { color: var(--gold-light); }
+
+  /* TIMELINE */
+  .timeline { margin: 0.75rem 0; }
+  .tl-item {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0.6rem;
+    align-items: flex-start;
+  }
+  .tl-date {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.78rem;
+    font-weight: 400;
+    color: var(--gold);
+    white-space: nowrap;
+    padding-top: 0.1rem;
+    min-width: 70px;
+  }
+  .tl-text { font-size: 0.88rem; color: #3a2e22; }
+
+  /* SUMMARY */
+  .summary-box {
+    background: linear-gradient(135deg, #f5f0e8, #ede4d0);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.1rem 1.4rem;
+    margin-top: 1.5rem;
+  }
+  .summary-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.95rem;
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+  }
+  .summary-box p { font-size: 0.85rem; color: var(--muted); margin: 0; }
+
+  /* QUESTIONS */
+  .questions-box {
+    background: #f0f7f7;
+    border-radius: 8px;
+    padding: 1.1rem 1.4rem;
+    margin-top: 1rem;
+  }
+  .questions-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.95rem;
+    color: var(--teal);
+    margin-bottom: 0.6rem;
+  }
+  .q-item {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 0.45rem;
+    font-size: 0.87rem;
+    color: #2a4040;
+  }
+  .q-item::before {
+    content: 'Q.';
+    font-family: 'DM Mono', monospace;
+    font-size: 0.75rem;
+    color: var(--teal);
+    font-weight: 400;
+    padding-top: 0.05rem;
+    white-space: nowrap;
+  }
+
+  /* FORMULA */
+  .formula {
+    background: #f5f0ff;
+    border: 1px solid #c8b8f0;
+    border-radius: 6px;
+    padding: 0.7rem 1.1rem;
+    margin: 0.75rem 0;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.85rem;
+    color: #2a1060;
+  }
+
+  /* GRID */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 0.75rem 0;
+  }
+  @media (max-width: 600px) { .two-col { grid-template-columns: 1fr; } }
+
+  .mini-card {
+    background: var(--parchment);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.8rem 1rem;
+  }
+  .mini-card .mc-title {
+    font-weight: 500;
+    font-size: 0.85rem;
+    color: var(--ink);
+    margin-bottom: 0.4rem;
+  }
+  .mini-card p { font-size: 0.82rem; margin: 0; }
+
+  /* DIVIDER */
+  .divider {
+    border: none;
+    border-top: 1px dashed var(--border);
+    margin: 1.25rem 0;
+  }
+
+  /* TAG */
+  .tag {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.15rem 0.5rem;
+    border-radius: 3px;
+    margin-right: 0.3rem;
+    margin-bottom: 0.3rem;
+  }
+  .tag-gold { background: #fff3cd; color: #7a4e00; border: 1px solid #e8c96a; }
+  .tag-teal { background: #e0f0f0; color: #1a5c5c; border: 1px solid #90c0c0; }
+  .tag-rust { background: #fce8e0; color: #7a2a0a; border: 1px solid #e0a090; }
+
+  /* CHAPTER INTRO */
+  .chapter-intro {
+    text-align: center;
+    padding: 0.5rem 0 1rem;
+  }
+  .chapter-intro h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--muted);
+    font-style: italic;
+    margin-bottom: 0.5rem;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 640px) {
+    .card-body { padding: 1.25rem 1.25rem; }
+    .card-header { padding: 1.25rem 1.25rem; }
+    main { padding: 1.5rem 1rem 4rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Monnaie &amp; <span>Finance Internationale</span></h1>
+  <p>Fiches de révision complètes — Chapitres 1 &amp; 2</p>
+</header>
+
+<nav>
+  <a href="#ch1-antiquite">Antiquité</a>
+  <a href="#ch1-medieval">Moyen Âge</a>
+  <a href="#ch1-sterling">Étalon-or</a>
+  <a href="#ch1-bretton">Bretton Woods</a>
+  <a href="#ch1-globalisation">Globalisation</a>
+  <a href="#ch2-change">Taux de change</a>
+  <a href="#ch2-parite">Parité des taux</a>
+  <a href="#ch2-dornbusch">Dornbusch</a>
+</nav>
+
+<main>
+
+<!-- ======================== CHAPITRE 1 ======================== -->
+<div class="chapter-intro">
+  <h3>Chapitre 1 — Histoire de la monnaie et du financement international</h3>
+</div>
+
+<!-- FICHE 1 : ORIGINES -->
+<div class="card" id="ch1-antiquite" style="animation-delay:0.05s">
+  <div class="card-header gold">
+    <div class="card-num">FICHE 01</div>
+    <div class="card-title-block">
+      <h2>Les origines de la monnaie</h2>
+      <div class="subtitle">De l'Égypte ancienne à la Grèce — avant J.-C.</div>
+    </div>
+  </div>
+  <div class="card-body">
+
+    <div class="section">
+      <div class="section-title">Les 3 fonctions de la monnaie</div>
+      <p>Avant de comprendre l'histoire, il faut savoir pourquoi la monnaie existe. Elle remplit toujours ces 3 rôles :</p>
+      <div class="two-col">
+        <div class="mini-card">
+          <div class="mc-title">📏 Unité de compte</div>
+          <p>Mesurer la valeur des choses. Ex : un sac d'orge vaut 2 poids de cuivre.</p>
+        </div>
+        <div class="mini-card">
+          <div class="mc-title">💳 Moyen de paiement</div>
+          <p>Servir d'intermédiaire pour les échanges (éviter le troc).</p>
+        </div>
+        <div class="mini-card">
+          <div class="mc-title">🏦 Réserve de valeur</div>
+          <p>Conserver un pouvoir d'achat dans le temps (épargne).</p>
+        </div>
+        <div class="mini-card">
+          <div class="mc-title">🔄 Le troc</div>
+          <p>Avant la monnaie : échanger directement un bien contre un autre. Très contraignant.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Chronologie des premières monnaies</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">Égypte antique</div>
+          <div class="tl-text">Unités de compte (sac d'orge, poids de cuivre/argent) mais <strong>pas de pièces</strong> — le troc domine. L'orge et les métaux servent aussi de réserves de valeur.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">Mésopotamie</div>
+          <div class="tl-text">Système plus avancé : on dépose son orge et on reçoit une <strong>tablette de cire</strong> attestant du dépôt. C'est l'ancêtre du chèque !</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">~600 av. J.-C.</div>
+          <div class="tl-text">La <strong>Grèce</strong> frappe les premières pièces métalliques (Égine, Corinthe, Athènes…). Sparte résiste en décourageant la thésaurisation.</div>
+        </div>
+      </div>
+
+      <div class="def-box">
+        <div class="term">Thésaurisation</div>
+        <div class="def">Accumuler de la monnaie sans la dépenser ni l'investir. Sparte voyait ça d'un mauvais œil car cela retire de la richesse de la circulation.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Monnaie et pouvoir politique</div>
+      <p>Frapper de la monnaie (mettre des pièces en circulation) a toujours été un <strong>privilège du pouvoir</strong>. Pourquoi ?</p>
+      <div class="def-box">
+        <div class="term">Le seigneuriage</div>
+        <div class="def">Profit que fait l'émetteur de monnaie en fabriquant des pièces. Si une pièce contient pour 8 g d'argent mais est "worth" 10 g d'argent en unité de compte, le roi gagne 2 g par pièce. C'est un impôt invisible.</div>
+      </div>
+      <div class="analogy-box">
+        <div class="an-label">Analogie moderne</div>
+        <p>C'est comme si vous imprimiez des billets de 10€ pour un coût de 0,10€ — vous gagnez 9,90€ de "seigneuriage" sur chaque billet. Les États modernes font encore ça !</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">L'empire carolingien — Charlemagne unifie la monnaie</div>
+      <p>Pépin le Bref puis <strong>Charlemagne</strong> créent un système monétaire unifié pour tout l'empire :</p>
+      <ul class="points">
+        <li>Unité de compte : la <strong>livre parisis</strong> (≈ 491 g d'argent)</li>
+        <li>Pièce principale : le <strong>denier</strong> (argent) = 1/240 de livre</li>
+        <li>Système : <strong>1 livre = 20 sous = 240 deniers</strong> — système qui durera jusqu'à la Révolution !</li>
+        <li>Exporté en Angleterre : 240 pennies = 1 Livre sterling</li>
+      </ul>
+      <div class="key-point">💡 <strong>À retenir :</strong> L'ordre monétaire dépend du pouvoir politique. Quand Charlemagne est fort → monnaie unifiée. Quand le pouvoir s'effrite après lui → désordre monétaire, chaque seigneur frappe sa propre monnaie.</div>
+    </div>
+
+    <div class="summary-box">
+      <h3>📌 Résumé ultra-court</h3>
+      <p>La monnaie naît du besoin de simplifier les échanges. Ses 3 fonctions : mesurer, payer, épargner. Le droit de frapper monnaie = pouvoir politique = source de revenus (seigneuriage). Charlemagne unifie tout, puis ça se fragmente à nouveau.</p>
+    </div>
+    <div class="questions-box">
+      <h3>🎯 Questions de révision</h3>
+      <div class="q-item">Quelles sont les 3 fonctions de la monnaie ? Donnez un exemple pour chacune.</div>
+      <div class="q-item">Qu'est-ce que le seigneuriage et pourquoi est-ce une source de pouvoir ?</div>
+      <div class="q-item">Quel système monétaire Charlemagne met-il en place ? Combien de deniers font une livre ?</div>
+    </div>
+  </div>
+</div>
+
+<!-- FICHE 2 : COMMERCE MÉDIÉVAL ET CHANGE -->
+<div class="card" id="ch1-medieval" style="animation-delay:0.1s">
+  <div class="card-header teal">
+    <div class="card-num">FICHE 02</div>
+    <div class="card-title-block">
+      <h2>Commerce médiéval, change et crédit</h2>
+      <div class="subtitle">Les premiers marchés financiers — XIe–XVe siècle</div>
+    </div>
+  </div>
+  <div class="card-body">
+
+    <div class="section">
+      <div class="section-title">Le désordre monétaire après les Carolingiens</div>
+      <p>Après Charlemagne, le système se fragmente : chaque comte, évêque ou seigneur frappe sa propre monnaie. Résultat ?</p>
+      <ul class="points">
+        <li>Des dizaines de monnaies coexistent avec <strong>poids et teneurs en argent différents</strong></li>
+        <li>Impossible de savoir si deux pièces "identiques" valent vraiment la même chose</li>
+        <li>Les échanges commerciaux sont freinés</li>
+      </ul>
+      <div class="example-box">
+        <div class="ex-label">Exemple concret</div>
+        <p>Au XIIe siècle, un denier de Cologne contient 1,30 g d'argent fin, un denier de Paris moins de 0,60 g, et un denier de Barcelone seulement 0,13 g. Ils s'appellent tous "denier" mais ne valent pas du tout la même chose !</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Les foires de Champagne — berceau du commerce européen</div>
+      <p>Les grandes foires (Troyes, Provins, Lagny, Bar-sur-Aube) attirent au XIIe siècle des marchands de toute l'Europe : lombards, vénitiens, florentins, flamands, allemands, espagnols...</p>
+      <div class="key-point"><strong>Problème central :</strong> Comment payer quand chacun a une monnaie différente ? → Naissance du <strong>change</strong> et du <strong>crédit</strong></div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">L'invention du change et des lettres de change</div>
+      <div class="def-box">
+        <div class="term">Le changeur (marchand-banquier)</div>
+        <div class="def">Il accepte votre monnaie étrangère et vous donne en échange la monnaie locale. Il prend une commission. C'est l'ancêtre du bureau de change à l'aéroport.</div>
+      </div>
+      <div class="def-box">
+        <div class="term">La lettre de change</div>
+        <div class="def">Un document écrit qui dit : "Payer à X la somme de Y en monnaie locale." Fonctionne à distance si le banquier a une "succursale" dans l'autre ville. C'est l'ancêtre du virement bancaire.</div>
+      </div>
+      <div class="analogy-box">
+        <div class="an-label">Analogie moderne</div>
+        <p>Imaginez envoyer de l'argent via PayPal à quelqu'un dans un autre pays : vous convertissez, PayPal garantit la conversion et le destinataire reçoit dans sa devise. C'est exactement ça, version médiévale.</p>
+      </div>
+      <div class="key-point"><strong>Naissance de la finance internationale :</strong> À Bruges, tous les changeurs ont un compte courant chez les autres changeurs. Le <strong>système de compensation interbancaire</strong> naît simultanément avec le change.</div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">La naissance du capitalisme à Venise</div>
+      <p>Le capitalisme naît quand la rémunération du capital se détache du travail et du prêt à intérêt :</p>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">Xe siècle</div>
+          <div class="tl-text"><strong>Colleganzia / Societas</strong> : le "capitaliste" apporte 2/3 du capital, le marchand apporte son travail + 1/3 du capital. Partage des profits.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">XIIe siècle</div>
+          <div class="tl-text"><strong>Commenda</strong> : le capitaliste apporte 100% du capital, le marchand apporte uniquement son travail. Partage : ¾ au capital, ¼ au travail.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">XIIIe siècle</div>
+          <div class="tl-text"><strong>Premières places financières</strong> : Bruges → puis Anvers → puis Amsterdam → puis Londres. Les "parts" dans les compagnies maritimes deviennent transmissibles et échangeables.</div>
+        </div>
+      </div>
+      <div class="key-point">💡 Ce capitalisme est d'abord lié aux <strong>activités risquées</strong> (commerce maritime). Sa généralisation à l'industrie attendra le XVIIIe siècle.</div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">La période mercantiliste et le bimétallisme (XVe–XVIIIe s.)</div>
+      <div class="def-box">
+        <div class="term">Bimétallisme</div>
+        <div class="def">Système où deux métaux (or ET argent) servent de base monétaire. Problème : si on découvre beaucoup d'argent (Amériques !), l'argent perd de la valeur par rapport à l'or → les gens gardent l'or et dépensent l'argent → "la mauvaise monnaie chasse la bonne" (Loi de Gresham).</div>
+      </div>
+      <p>Grandes monnaies de l'époque :</p>
+      <ul class="points">
+        <li><strong>Le thaler</strong> : monnaie d'argent du Saint-Empire germanique (donné son nom au "dollar")</li>
+        <li><strong>La piastre (8 réaux)</strong> : monnaie de l'empire espagnol, circule partout dans le monde jusqu'au XIXe siècle</li>
+        <li>Le dollar américain est initialement une monnaie argent, calqué sur la piastre</li>
+      </ul>
+    </div>
+
+    <div class="summary-box">
+      <h3>📌 Résumé ultra-court</h3>
+      <p>Le désordre monétaire médiéval crée le besoin de changer des monnaies → naissance des changeurs, lettres de change, et premier système de compensation interbancaire. Venise invente le capitalisme via le partage des profits maritimes. La découverte des Amériques inonde l'Europe de métaux précieux et crée des désordres monétaires.</p>
+    </div>
+    <div class="questions-box">
+      <h3>🎯 Questions de révision</h3>
+      <div class="q-item">Qu'est-ce qu'une lettre de change et comment fonctionne-t-elle ?</div>
+      <div class="q-item">Expliquez la différence entre la commenda et la colleganzia.</div>
+      <div class="q-item">Pourquoi dit-on "la mauvaise monnaie chasse la bonne" dans un système bimétalliste ?</div>
+      <div class="q-item">Pourquoi la découverte du Nouveau Monde crée-t-elle des désordres monétaires ?</div>
+    </div>
+  </div>
+</div>
+
+<!-- FICHE 3 : ÉTALON OR -->
+<div class="card" id="ch1-sterling" style="animation-delay:0.15s">
+  <div class="card-header rust">
+    <div class="card-num">FICHE 03</div>
+    <div class="card-title-block">
+      <h2>L'étalon sterling et l'étalon or</h2>
+      <div class="subtitle">La suprématie britannique — 1694 à 1914</div>
+    </div>
+  </div>
+  <div class="card-body">
+
+    <div class="section">
+      <div class="section-title">La Banque d'Angleterre (1694) — Comment ça marche ?</div>
+      <p>Créée pour financer les guerres de la couronne britannique. Fonctionnement :</p>
+      <div class="analogy-box">
+        <div class="an-label">Analogie simplifiée</div>
+        <p>Imaginez : la Banque d'Angleterre reçoit de l'or des particuliers → elle leur donne des billets convertibles en or → elle prête cet or au Trésor → le Trésor lui donne des obligations (reconnaissances de dette). Tout le monde y gagne : la Banque a des intérêts, l'État a du cash, les gens ont des billets pratiques.</p>
+      </div>
+      <div class="key-point"><strong>Bank Charter Act de 1844 :</strong> les billets de la Banque d'Angleterre deviennent la <em>seule</em> monnaie légale, garantis par une couverture or. L'Angleterre bascule officiellement en étalon or.</div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">L'étalon or international (1880–1914)</div>
+      <div class="def-box">
+        <div class="term">Étalon or</div>
+        <div class="def">Système où chaque monnaie est définie par un poids d'or fixe. Ex : 1 livre sterling = X grammes d'or. Les changes sont donc fixes entre eux (ils dépendent tous de l'or).</div>
+      </div>
+      <p>L'or s'impose non pas pour ses propriétés magiques, mais parce que <strong>tous les pays ont besoin d'un étalon commun</strong> pour que les paiements internationaux fonctionnent.</p>
+      <div class="section-title" style="margin-top:1rem;">Pourquoi l'or devient-il universel ? Géopolitique !</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">1865</div>
+          <div class="tl-text">Fin de la guerre de Sécession. Les Nordistes (alliés des Britanniques) avaient émis des emprunts garantis en or → transition vers l'étalon or en 1873.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">1871</div>
+          <div class="tl-text">La Prusse bat la France et adopte l'étalon or pour l'Allemagne unifiée (mark-or).</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">1876</div>
+          <div class="tl-text">La France abandonne son "Union latine" et rejoint l'étalon or. Le mouvement devient mondial.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">1880–1914</div>
+          <div class="tl-text"><strong>Étalon or classique</strong> : première ère de mondialisation des échanges. Réserves des banques centrales en sterling, prix mondiaux en sterling → c'est en réalité un <em>étalon sterling</em>.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">L'entre-deux-guerres — L'étalon or vacille</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">1914–1918</div>
+          <div class="tl-text">La Première Guerre mondiale force les États à imprimer de la monnaie → ils suspendent la convertibilité or. Seuls les USA maintiennent l'étalon or.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">1925</div>
+          <div class="tl-text">Le Royaume-Uni revient à l'étalon or à sa parité d'avant-guerre → provoque une déflation sévère (les prix doivent baisser pour rendre ça possible).</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">1929–1936</div>
+          <div class="tl-text">La Grande Dépression force les pays à quitter l'étalon or : UK (1931), USA (1933), France (1936). Les années 1930 = monnaies fiduciaires.</div>
+        </div>
+      </div>
+      <div class="key-point">💡 <strong>Leçon importante :</strong> Les chercheurs pensent aujourd'hui que l'étalon or a <em>aggravé</em> la crise de 1929 (en empêchant les gouvernements d'injecter de la monnaie pour relancer l'économie).</div>
+
+      <div class="def-box">
+        <div class="term">Monnaie fiduciaire (ou fiat money)</div>
+        <div class="def">Monnaie qui n'est pas convertible en or ou autre métal. Elle vaut ce qu'elle vaut parce que tout le monde <em>fait confiance</em> à l'État qui l'émet. "Fiat" = "qu'il en soit ainsi" en latin. C'est notre système actuel !</div>
+      </div>
+    </div>
+
+    <div class="summary-box">
+      <h3>📌 Résumé ultra-court</h3>
+      <p>La Banque d'Angleterre (1694) invente la banque centrale moderne. L'étalon or (1880–1914) = première mondialisation. Son adoption est autant politique qu'économique. La 1re GM le brise. L'entre-deux-guerres est chaotique. La crise de 1929 tue définitivement l'étalon or et on passe aux monnaies fiduciaires.</p>
+    </div>
+    <div class="questions-box">
+      <h3>🎯 Questions de révision</h3>
+      <div class="q-item">Comment fonctionne la Banque d'Angleterre à sa création ? Qui finance qui ?</div>
+      <div class="q-item">Pourquoi l'étalon or est-il appelé "étalon sterling" en pratique ?</div>
+      <div class="q-item">Quels événements géopolitiques favorisent l'adoption de l'étalon or international ?</div>
+      <div class="q-item">Pourquoi l'étalon or aggrave-t-il la crise de 1929 ?</div>
+    </div>
+  </div>
+</div>
+
+<!-- FICHE 4 : BRETTON WOODS -->
+<div class="card" id="ch1-bretton" style="animation-delay:0.2s">
+  <div class="card-header ink">
+    <div class="card-num">FICHE 04</div>
+    <div class="card-title-block">
+      <h2>Bretton Woods &amp; l'après-guerre</h2>
+      <div class="subtitle">Le système dollar-or — 1944 à 1976</div>
+    </div>
+  </div>
+  <div class="card-body">
+
+    <div class="section">
+      <div class="section-title">Qu'est-ce que Bretton Woods ? (1944)</div>
+      <p>En juillet 1944, 44 pays alliés se réunissent à Bretton Woods (New Hampshire, USA) pour concevoir le système monétaire d'après-guerre. Le résultat :</p>
+      <ul class="points">
+        <li>Le <strong>dollar est lié à l'or</strong> : 35 $ = 1 once d'or</li>
+        <li>Toutes les autres monnaies sont <strong>convertibles en dollars</strong> à taux fixe</li>
+        <li>Les changes sont donc <strong>fixes entre eux</strong> (via le dollar)</li>
+        <li>Les États peuvent librement acheter/vendre des devises sur le marché libre</li>
+        <li>Création du <strong>FMI</strong> pour aider les pays en difficulté et imposer une discipline</li>
+      </ul>
+      <div class="key-point">💡 Règle implicite (jamais écrite) : les États et Banques Centrales ne demandent <em>pas</em> la conversion de leurs dollars en or. Le système repose sur la confiance.</div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Pourquoi ça a marché pendant 25 ans ?</div>
+      <div class="two-col">
+        <div class="mini-card">
+          <div class="mc-title">📈 Croissance forte</div>
+          <p>Les "Trente Glorieuses" : croissance sans inflation → les recettes fiscales augmentent automatiquement → pas besoin de s'endetter.</p>
+        </div>
+        <div class="mini-card">
+          <div class="mc-title">🏭 Commerce limité</div>
+          <p>Les échanges internationaux progressent moins vite que le PIB → les pays construisent leur industrie nationale → moins de tensions sur les changes.</p>
+        </div>
+        <div class="mini-card">
+          <div class="mc-title">🔒 Contrôle des capitaux</div>
+          <p>Impossible de maintenir change fixe + autonomie monétaire + libre circulation des capitaux : la plupart des pays contrôlent les mouvements de capitaux.</p>
+        </div>
+        <div class="mini-card">
+          <div class="mc-title">💪 Finance publique dominante</div>
+          <p>Les États et Trésors publics dominent la finance. En France : banques nationalisées, Caisse des Dépôts, Caisses d'Épargne canalisent l'épargne vers l'investissement public.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Pourquoi Bretton Woods s'effondre (fin des années 1960)</div>
+      <p>Plusieurs facteurs simultanés :</p>
+      <ul class="points">
+        <li><strong>Les pétrodollars :</strong> les exportations de pétrole créent des masses de dollars déposés dans des banques britanniques (eurodollars) → les réserves or de la Fed fondent de 25 à 11 milliards $</li>
+        <li><strong>La guerre du Vietnam</strong> creuse les déficits américains</li>
+        <li><strong>L'inflation importée :</strong> trop de dollars en circulation → inflation dans les pays créditeurs</li>
+        <li><strong>Le premier choc pétrolier (1973)</strong> aggrave tout</li>
+      </ul>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">Août 1971</div>
+          <div class="tl-text">Nixon suspend la convertibilité du dollar en or (le "Nixon Shock").</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">Déc. 1971</div>
+          <div class="tl-text">Accords Smithsoniens : dévaluation du dollar, tentative de sauver Bretton Woods. Échec.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">1973</div>
+          <div class="tl-text">Nouvelle dévaluation + les grandes monnaies commencent à flotter.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">1976</div>
+          <div class="tl-text"><strong>Accords de la Jamaïque :</strong> adoption officielle du système de changes flottants. Fin de Bretton Woods.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Le "triangle d'incompatibilité" (notion clé !)</div>
+      <div class="key-point">
+        <strong>Il est IMPOSSIBLE d'avoir simultanément :</strong><br>
+        1. Un change fixe<br>
+        2. Une politique monétaire autonome<br>
+        3. La libre circulation des capitaux<br><br>
+        On peut en avoir deux, jamais les trois. C'est pourquoi pendant Bretton Woods, beaucoup de pays contrôlaient les capitaux.
+      </div>
+      <div class="analogy-box">
+        <div class="an-label">Analogie</div>
+        <p>C'est comme essayer de contrôler trois robinets (change, taux d'intérêt, capitaux) avec seulement deux mains. Vous pouvez toujours en tenir deux, mais le troisième s'échappe.</p>
+      </div>
+    </div>
+
+    <div class="summary-box">
+      <h3>📌 Résumé ultra-court</h3>
+      <p>Bretton Woods (1944) = changes fixes via le dollar lié à l'or + FMI. Fonctionne 25 ans grâce à la croissance forte et au contrôle des capitaux. S'effondre à cause des pétrodollars, des déficits américains et de l'inflation. Fin officielle en 1976 avec les changes flottants généralisés.</p>
+    </div>
+    <div class="questions-box">
+      <h3>🎯 Questions de révision</h3>
+      <div class="q-item">Quel est le principe central de Bretton Woods ? Quel rôle joue le dollar ?</div>
+      <div class="q-item">Expliquez le "triangle d'incompatibilité". Pourquoi est-ce une contrainte fondamentale ?</div>
+      <div class="q-item">Qu'est-ce qu'un "eurodollar" et pourquoi a-t-il fragilisé Bretton Woods ?</div>
+      <div class="q-item">Qu'est-ce que le FMI et quel est son rôle ?</div>
+    </div>
+  </div>
+</div>
+
+<!-- FICHE 5 : GLOBALISATION FINANCIÈRE -->
+<div class="card" id="ch1-globalisation" style="animation-delay:0.25s">
+  <div class="card-header sage">
+    <div class="card-num">FICHE 05</div>
+    <div class="card-title-block">
+      <h2>Systèmes hybrides &amp; globalisation financière</h2>
+      <div class="subtitle">Le SME, le "Big Bang" londonien et les crises — 1972 à aujourd'hui</div>
+    </div>
+  </div>
+  <div class="card-body">
+
+    <div class="section">
+      <div class="section-title">Les tentatives européennes de changes hybrides</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">1972</div>
+          <div class="tl-text"><strong>Serpent monétaire :</strong> marges de fluctuation de ±2,25% entre les monnaies européennes. Vite abandonné car la livre et la lire sont trop "faibles", le DM trop "fort".</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">1979</div>
+          <div class="tl-text"><strong>ECU + SME :</strong> l'ECU est un panier de toutes les monnaies européennes. Chaque monnaie flotte avec ±1,125% par rapport à l'ECU.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">1983</div>
+          <div class="tl-text">La France adopte la "politique du franc fort" avec Fabius → début du chemin vers l'Euro.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">1992–1993</div>
+          <div class="tl-text">Attaques spéculatives (dont Soros contre la livre). Le SME éclate : marges élargies à ±15%. Fin du SME.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Le tournant libéral des années 1980</div>
+      <ul class="points">
+        <li><strong>1986 — "Big Bang" de Londres :</strong> réforme radicale du marché financier londonien. Accès direct pour tous les intermédiaires, ouverture aux groupes étrangers. Londres devient la 1ère place mondiale.</li>
+        <li><strong>NASDAQ :</strong> New York crée un marché pour les start-ups.</li>
+        <li>Passage d'une "économie d'endettement" (banques) à une "économie de marchés financiers"</li>
+        <li>Essor des marchés off-shore, de l'évasion fiscale normalisée</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-title">La succession des crises financières</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">1987</div>
+          <div class="tl-text">Krach mondial (-30% en quelques jours). Cause : bulle spéculative + ordres automatisés. Récupération en 1 an.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">1994–95</div>
+          <div class="tl-text"><strong>Crise du Peso / "Tequila Crisis"</strong> : Mexique → affecte le dollar → achève les restes du SME.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">1997</div>
+          <div class="tl-text"><strong>Crise asiatique :</strong> Thaïlande, Corée, Indonésie… Causes similaires à la crise mexicaine.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2000–2002</div>
+          <div class="tl-text"><strong>Bulle Internet :</strong> crash des valeurs "Nouvelle Économie". Dure plus de 2 ans.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2007–2008</div>
+          <div class="tl-text"><strong>Crise des subprimes :</strong> crise bancaire causée par des innovations financières toxiques. Les États sauvent les banques.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2010</div>
+          <div class="tl-text"><strong>Crise des dettes souveraines :</strong> Grèce, Espagne, Portugal, Irlande, Italie.</div>
+        </div>
+      </div>
+
+      <div class="def-box">
+        <div class="term">Subprimes</div>
+        <div class="def">Prêts immobiliers accordés à des ménages américains peu solvables (sous-prime = sous le seuil de qualité standard). Ces créances ont été "titrisées" (transformées en produits financiers) et vendues dans le monde entier. Quand les emprunteurs n'ont plus pu payer → effondrement mondial.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Le système actuel : "systèmes en coin"</div>
+      <p>Après toutes ces crises, on tend vers une polarisation :</p>
+      <div class="two-col">
+        <div class="mini-card">
+          <div class="mc-title">Changes flexibles (les grands)</div>
+          <p>Dollar, Euro, Yen, Livre : les banques centrales n'interviennent PAS sur les changes. Elles ciblent l'inflation et la stabilité financière.</p>
+        </div>
+        <div class="mini-card">
+          <div class="mc-title">Systèmes ultra-fixes (les petits)</div>
+          <p>Unions monétaires (euro, franc CFA), dollarisation (Panama, Équateur, Monténégro), currency boards (Bosnie…).</p>
+        </div>
+      </div>
+      <p style="margin-top:0.75rem;">Le dollar reste la monnaie internationale dominante (≈60% des réserves mondiales). L'euro est n°2. Le Renminbi monte.</p>
+    </div>
+
+    <div class="summary-box">
+      <h3>📌 Résumé ultra-court</h3>
+      <p>Post-Bretton Woods = tentatives hybrides européennes qui échouent toutes (serpent, SME). Les années 1980 = libéralisation totale des marchés. Succession de crises de 1987 à 2010. Aujourd'hui : grands pays en changes flexibles, petits pays en systèmes ultra-fixes. Dollar toujours dominant.</p>
+    </div>
+    <div class="questions-box">
+      <h3>🎯 Questions de révision</h3>
+      <div class="q-item">Qu'est-ce que l'ECU et comment fonctionnait le SME ?</div>
+      <div class="q-item">Pourquoi le "Big Bang" londonien de 1986 est-il un tournant ?</div>
+      <div class="q-item">Expliquez la crise des subprimes en 3-4 phrases simples.</div>
+      <div class="q-item">Qu'est-ce qu'une "dollarisation" ? Citez un exemple et ses avantages/inconvénients.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ======================== CHAPITRE 2 ======================== -->
+<div class="chapter-intro">
+  <h3>Chapitre 2 — Les taux de change : définitions et modèles</h3>
+</div>
+
+<!-- FICHE 6 : TAUX DE CHANGE -->
+<div class="card" id="ch2-change" style="animation-delay:0.3s">
+  <div class="card-header navy">
+    <div class="card-num">FICHE 06</div>
+    <div class="card-title-block">
+      <h2>Taux de change : définitions &amp; régimes</h2>
+      <div class="subtitle">Nominal, réel, PPA, régimes de change</div>
+    </div>
+  </div>
+  <div class="card-body">
+
+    <div class="section">
+      <div class="section-title">Taux de change nominal : "au certain" vs "à l'incertain"</div>
+      <div class="example-box">
+        <div class="ex-label">Exemple numérique</div>
+        <p><strong>1 euro = 1,16 dollar</strong> → c'est le taux "au certain" de l'euro (prix de l'euro exprimé en dollars).<br>
+        <strong>1 dollar = 0,86 euro</strong> → c'est le taux "au certain" du dollar (ou "à l'incertain" de l'euro).</p>
+      </div>
+      <div class="def-box">
+        <div class="term">Taux au certain</div>
+        <div class="def">Le prix d'UNE unité de votre monnaie exprimé en monnaie étrangère. En Europe : 1 euro = X dollars.</div>
+      </div>
+      <div class="def-box">
+        <div class="term">Taux à l'incertain</div>
+        <div class="def">Combien de votre monnaie faut-il pour acheter 1 unité de monnaie étrangère. Ex : 1 dollar = 0,86 euro.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Taux de change réel et Parité des Pouvoirs d'Achat (PPA)</div>
+      <div class="formula">q = (e × P_domestique) / P_étranger</div>
+      <p>où <em>e</em> = taux nominal, <em>P</em> = niveau des prix.</p>
+      <div class="example-box">
+        <div class="ex-label">Exemple du Big Mac</div>
+        <p>Si un Big Mac coûte 5€ en France et 6$ aux USA, et que 1€ = 1,20$, alors 5€ = 6$ → le taux de change réel = 1. Les prix sont "en parité". Si en convertissant on peut avoir plus de Big Mac aux USA, le dollar est sous-évalué.</p>
+      </div>
+      <div class="key-point"><strong>PPA (Parité des Pouvoirs d'Achat) :</strong> À l'équilibre, avec les taux de change réels, le même panier de biens échangeables devrait coûter le même prix partout. Si q ≠ 1, des flux commerciaux devraient rétablir l'équilibre.</div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Les différents régimes de change</div>
+      <p>Un régime de change = la politique d'une banque centrale vis-à-vis du taux de change.</p>
+
+      <div class="def-box">
+        <div class="term">Changes fixes (hard/soft pegs)</div>
+        <div class="def">La banque centrale s'engage à maintenir sa monnaie à un taux fixe. Elle doit acheter/vendre des devises pour maintenir ce cours. Risque : si les réserves s'épuisent, crise de change. Ex : la livre libanaise jusqu'en 2020.</div>
+      </div>
+
+      <div class="def-box">
+        <div class="term">Changes flexibles (flottants)</div>
+        <div class="def">La banque centrale ne fait rien : le taux de change fluctue librement selon l'offre et la demande. Elle peut se concentrer sur d'autres objectifs (inflation, emploi). Ex : euro, dollar, yen.</div>
+      </div>
+
+      <div class="def-box">
+        <div class="term">Régimes intermédiaires</div>
+        <div class="def">Entre les deux : bandes de fluctuation (serpent monétaire), ancrages glissants (crawling pegs = on dévalue progressivement de façon anticipée, comme la Chine jusqu'en 2012).</div>
+      </div>
+
+      <div class="def-box">
+        <div class="term">Régimes ultra-fixes</div>
+        <div class="def">Unions monétaires (euro, franc CFA), dollarisation (la monnaie étrangère = seule monnaie), currency boards (la masse monétaire est strictement adossée aux réserves en devises).</div>
+      </div>
+
+      <div class="analogy-box">
+        <div class="an-label">Analogie : le curseur</div>
+        <p>Imaginez un curseur de "liberté du change" : à gauche, change totalement fixe (ultra-stable mais dangereux si attaqué), à droite, change totalement libre (souple mais volatil). Chaque pays choisit sa position selon sa situation.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Cas d'étude : la crise de la livre libanaise</div>
+      <ul class="points">
+        <li>1997–2018 : le Liban maintient un taux fixe (soft peg) livre/dollar</li>
+        <li>La dette publique en dollars s'accumule. Les banques engrangent des profits énormes.</li>
+        <li>Août 2019 : début de spéculation contre la livre (crainte de défaut de l'État)</li>
+        <li>9 mars 2020 : défaut de l'État → effondrement de la livre</li>
+      </ul>
+      <p>Morale : les changes fixes sont vulnérables aux attaques spéculatives si le pays perd sa crédibilité.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Cas d'étude : l'UEMOA (franc CFA)</div>
+      <ul class="points">
+        <li>8 pays d'Afrique de l'Ouest (Sénégal, Côte d'Ivoire, Mali…) partagent le franc CFA</li>
+        <li>Taux fixe garanti par la France, puis arrimé à l'euro</li>
+        <li>Avantage : stabilité, crédibilité. Inconvénient : perte de compétitivité, impossible d'ajuster par le change</li>
+        <li>1994 : dévaluation de 50% (négociée avec la France) → améliore la compétitivité mais appauvrit les populations</li>
+        <li>Actuellement : Mali, Burkina Faso et Niger envisagent de partir, sans solution crédible</li>
+      </ul>
+    </div>
+
+    <div class="summary-box">
+      <h3>📌 Résumé ultra-court</h3>
+      <p>Taux nominal = prix d'une monnaie en l'autre. Taux réel = ajusté par les prix, révèle la compétitivité. PPA = un même bien devrait coûter le même prix partout. Les régimes vont de l'ultra-fixe (union monétaire) au libre flottement, avec des régimes intermédiaires. Chaque choix a ses avantages et risques.</p>
+    </div>
+    <div class="questions-box">
+      <h3>🎯 Questions de révision</h3>
+      <div class="q-item">Quelle est la différence entre taux de change "au certain" et "à l'incertain" ?</div>
+      <div class="q-item">Qu'est-ce que la PPA et pourquoi le taux de change réel tend-il vers 1 ?</div>
+      <div class="q-item">Citez les 3 grands types de régimes de change avec un exemple chacun.</div>
+      <div class="q-item">Pourquoi la livre libanaise s'est-elle effondrée ? Quel régime avait-elle ?</div>
+      <div class="q-item">Quels sont les avantages et inconvénients du franc CFA pour les pays africains ?</div>
+    </div>
+  </div>
+</div>
+
+<!-- FICHE 7 : PARITÉ DES TAUX D'INTÉRÊT -->
+<div class="card" id="ch2-parite" style="animation-delay:0.35s">
+  <div class="card-header gold">
+    <div class="card-num">FICHE 07</div>
+    <div class="card-title-block">
+      <h2>Parité des taux d'intérêt</h2>
+      <div class="subtitle">Comment les taux d'intérêt déterminent les changes</div>
+    </div>
+  </div>
+  <div class="card-body">
+
+    <div class="section">
+      <div class="section-title">L'idée de base</div>
+      <p>Vous avez 1 000 € à placer pour un an. Deux options :</p>
+      <div class="two-col">
+        <div class="mini-card">
+          <div class="mc-title">Option A : placer en euros</div>
+          <p>Vous obtenez <strong>(1 + i€) × 1000 €</strong> dans un an.</p>
+        </div>
+        <div class="mini-card">
+          <div class="mc-title">Option B : placer en dollars</div>
+          <p>Convertir en $ → placer → reconvertir en €. Vous obtenez <strong>S/F × (1 + i$) × 1000 €</strong>.</p>
+        </div>
+      </div>
+      <p style="margin-top:0.75rem;">Si A &gt; B : tout le monde place en euros → l'euro monte. Si B &gt; A : tout le monde place en dollars → l'euro baisse. <strong>À l'équilibre, les deux doivent être égaux.</strong></p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Parité des taux d'intérêt COUVERTS (PTIC)</div>
+      <div class="formula">(1 + i_domestique) = (S/F) × (1 + i_étranger)</div>
+      <p>où <strong>S</strong> = taux au comptant (spot), <strong>F</strong> = taux à terme (forward).</p>
+      <div class="def-box">
+        <div class="term">Taux au comptant (spot)</div>
+        <div class="def">Le taux de change d'aujourd'hui pour une transaction immédiate.</div>
+      </div>
+      <div class="def-box">
+        <div class="term">Taux à terme (forward)</div>
+        <div class="def">Taux de change négocié aujourd'hui pour une transaction future. Permet d'éliminer le risque de change.</div>
+      </div>
+      <p><strong>Couverte</strong> = vous vous protégez contre le risque de change en fixant le taux de reconversion via un contrat à terme. Pas de risque, pas de spéculation.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Report et déport</div>
+      <div class="def-box">
+        <div class="term">Report</div>
+        <div class="def">Le taux à terme est PLUS ÉLEVÉ que le taux au comptant. Cela signifie que le taux d'intérêt domestique est plus bas que le taux étranger. La monnaie est "en report" → elle devrait s'apprécier à terme pour compenser la différence de taux.</div>
+      </div>
+      <div class="def-box">
+        <div class="term">Déport</div>
+        <div class="def">Le taux à terme est PLUS BAS que le taux au comptant. La monnaie est "en déport" → taux d'intérêt domestique plus élevé que l'étranger.</div>
+      </div>
+      <div class="key-point"><strong>Règle générale :</strong> Une baisse des taux directeurs d'une banque centrale → la monnaie nationale se déprécie (car les capitaux fuient vers des placements plus rémunérateurs ailleurs).</div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Parité des taux d'intérêt NON-COUVERTS (PTINC)</div>
+      <div class="formula">(1 + i_domestique) = (S/E[S]) × (1 + i_étranger)</div>
+      <p>où <strong>E[S]</strong> = anticipation du taux de change futur.</p>
+      <p><strong>Non-couverte</strong> = il n'y a pas de contrat à terme. Les opérateurs spéculent sur le taux de change futur. Le taux de change actuel dépend de ce que tout le monde anticipe pour l'avenir.</p>
+      <div class="example-box">
+        <div class="ex-label">Exemple concret</div>
+        <p>Si la BCE baisse ses taux en septembre 2014, les investisseurs anticipent une dépréciation de l'euro → ils vendent des euros → l'euro baisse effectivement face au franc suisse. C'est exactement ce qui s'est passé (cf. graphique du cours).</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">La relation entre taux réels et changes réels</div>
+      <div class="formula">Δq = r_domestique − r_étranger</div>
+      <p>où <strong>r</strong> = taux d'intérêt réel = taux nominal − inflation anticipée.</p>
+      <div class="key-point"><strong>Résultat important :</strong> Si les taux d'intérêt réels sont plus élevés à l'étranger → le taux de change réel du pays domestique BAISSE (sa monnaie perd du pouvoir d'achat réel).</div>
+
+      <div class="analogy-box">
+        <div class="an-label">Pourquoi intuitivement ?</div>
+        <p>Si l'étranger offre de meilleurs rendements réels, les capitaux partent vers l'étranger → on vend la monnaie domestique → elle se déprécie. Simple !</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Les limites de la parité des taux d'intérêt</div>
+      <ul class="points">
+        <li>Les coûts de transaction empêchent l'arbitrage pour les particuliers</li>
+        <li>Les placements ont des risques de contrepartie différents (risque politique, liquidité...)</li>
+        <li>En change fixe : c'est le taux d'intérêt qui s'ajuste, pas le change</li>
+        <li>Petits pays : le change est souvent "donné" de l'extérieur, c'est le taux d'intérêt domestique qui s'adapte</li>
+      </ul>
+    </div>
+
+    <div class="summary-box">
+      <h3>📌 Résumé ultra-court</h3>
+      <p>Les capitaux vont là où les rendements sont les meilleurs → les différences de taux d'intérêt déterminent les mouvements de change. Parité couverte (avec contrat à terme) = pas de risque. Parité non-couverte = spéculation sur l'avenir. Une baisse de taux directeurs = dépréciation de la monnaie. Les taux réels plus élevés à l'étranger = dépréciation réelle domestique.</p>
+    </div>
+    <div class="questions-box">
+      <h3>🎯 Questions de révision</h3>
+      <div class="q-item">Expliquez avec vos mots le mécanisme de la parité des taux d'intérêt. Pourquoi les deux placements doivent-ils rapporter la même chose à l'équilibre ?</div>
+      <div class="q-item">Quelle est la différence entre la parité couverte et non-couverte ?</div>
+      <div class="q-item">Qu'est-ce qu'un taux "en report" ? Que cela dit-il sur les taux d'intérêt ?</div>
+      <div class="q-item">Que se passe-t-il sur le marché des changes quand la BCE baisse ses taux directeurs ?</div>
+    </div>
+  </div>
+</div>
+
+<!-- FICHE 8 : APPROCHE QUANTITATIVISTE ET DORNBUSCH -->
+<div class="card" id="ch2-dornbusch" style="animation-delay:0.4s">
+  <div class="card-header teal">
+    <div class="card-num">FICHE 08</div>
+    <div class="card-title-block">
+      <h2>Modèles de change : Frenkel-Mussa &amp; Dornbusch</h2>
+      <div class="subtitle">L'approche monétaire et le surajustement du change</div>
+    </div>
+  </div>
+  <div class="card-body">
+
+    <div class="section">
+      <div class="section-title">Le mécanisme de Hume (base de tout)</div>
+      <p>David Hume (XVIIIe s.) explique comment les déséquilibres commerciaux se corrigent sous étalon or :</p>
+      <div class="analogy-box">
+        <div class="an-label">Mécanisme "prix-flux-espèces"</div>
+        <p>Pays en déficit commercial → sortie d'or → masse monétaire diminue → les prix baissent → le pays devient compétitif → ses exportations remontent → retour à l'équilibre. Automatique et élégant… en théorie.</p>
+      </div>
+      <p>Ce mécanisme suppose que les prix sont <strong>flexibles</strong> et qu'il y a une relation quantitative directe entre monnaie et prix (théorie quantitative de la monnaie).</p>
+      <div class="def-box">
+        <div class="term">Théorie quantitative de la monnaie</div>
+        <div class="def">Plus de monnaie en circulation → hausse des prix (inflation). La relation : M × V = P × Y (masse monétaire × vitesse de circulation = niveau des prix × production réelle). Simple mais contredit par la période post-Covid où les QE n'ont pas créé d'inflation immédiate.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Le modèle de Frenkel-Mussa (1970s) — Prix flexibles</div>
+      <p>Ce modèle dit que le taux de change est <strong>un phénomène purement monétaire</strong>. Sa formule clé :</p>
+      <div class="formula">e_t = −(m_t − m_t^f) + α(y_t − y_t^f)</div>
+      <p>En clair : le taux de change (e) dépend de :</p>
+      <ul class="points">
+        <li><strong>La différence de masses monétaires</strong> : si votre pays imprime plus de monnaie que l'étranger → votre monnaie se déprécie</li>
+        <li><strong>La différence de revenus réels</strong> : si votre PIB croît plus vite → votre monnaie s'apprécie (plus de demande de votre monnaie)</li>
+      </ul>
+      <div class="key-point"><strong>Conclusion Frenkel-Mussa :</strong> Une banque centrale qui imprime plus de monnaie voit sa monnaie se déprécier proportionnellement. Les variables réelles (PIB, emploi) ne changent pas à long terme.</div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Le modèle de Dornbusch (1976) — Prix visqueux</div>
+      <p>Dornbusch part d'une observation simple : dans la réalité, les taux de change <strong>sur-réagissent</strong> aux chocs monétaires. Pourquoi ?</p>
+      <div class="key-point"><strong>Hypothèse centrale de Dornbusch :</strong> Les prix des biens (inflation) s'ajustent LENTEMENT. Le taux de change (marché financier), lui, s'ajuste INSTANTANÉMENT.</div>
+      <div class="section-title" style="margin-top:1rem;">Le mécanisme pas à pas</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">Choc :</div>
+          <div class="tl-text">La banque centrale augmente la masse monétaire. Les prix ne bougent pas encore.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">Court terme :</div>
+          <div class="tl-text">Plus de monnaie → les taux d'intérêt baissent → selon la PTINC, le change se déprécie <em>immédiatement et fortement</em> (surajustement). Le change va même plus loin que son niveau d'équilibre final !</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">Moyen terme :</div>
+          <div class="tl-text">La dépréciation booste les exportations → la demande intérieure augmente → les prix commencent lentement à monter (inflation).</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">Long terme :</div>
+          <div class="tl-text">La hausse des prix diminue les encaisses réelles → les taux d'intérêt remontent → le change s'apprécie progressivement jusqu'à son niveau d'équilibre final. Tout est nominal, rien de réel n'a changé.</div>
+        </div>
+      </div>
+      <div class="analogy-box">
+        <div class="an-label">Analogie : le pendule</div>
+        <p>Quand vous poussez un pendule, il ne s'arrête pas immédiatement à la nouvelle position d'équilibre — il dépasse, revient, oscille avant de se stabiliser. C'est le surajustement de Dornbusch.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">La "guerre des monnaies" — conséquence de Dornbusch</div>
+      <p>Si baisser ses taux déprécie sa monnaie et rend ses exportations compétitives, les pays peuvent être tentés de faire de la "guerre des monnaies" :</p>
+      <ul class="points">
+        <li>Pays A baisse ses taux → sa monnaie se déprécie → ses exportations deviennent moins chères</li>
+        <li>Pays B voit ses exportations menacées → pression pour qu'il baisse aussi ses taux</li>
+        <li>Si Pays B a de l'inflation et ne peut pas, sa compétitivité se dégrade durablement</li>
+      </ul>
+      <div class="key-point">Limite : à long terme, la dépréciation finit par créer de l'inflation dans le pays A, effaçant l'avantage compétitif. Sauf si les marchés financiers absorbent les excès de liquidité (ce qui s'est passé avant le Covid).</div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Les approches transactionnelles — Qui choisit quelle monnaie ?</div>
+      <p>Une autre façon de penser les changes : pourquoi certaines monnaies s'imposent-elles à l'international ?</p>
+      <ul class="points">
+        <li><strong>Jones (1972) :</strong> la monnaie qui s'impose est celle la plus abondante (pas la plus précieuse).</li>
+        <li><strong>Kiyotaki &amp; Wright (1989) :</strong> la monnaie qui s'impose est celle qui est la plus acceptée par les autres → effet réseau (comme WhatsApp : vous l'utilisez parce que tout le monde l'utilise).</li>
+        <li><strong>Paradoxe :</strong> plus une monnaie est abondante, plus elle circule → plus elle est demandée → l'inflation ne l'érode pas forcément (contrairement à la théorie quantitative). Le dollar en est l'exemple parfait.</li>
+      </ul>
+      <div class="key-point">
+        <strong>Implications pratiques :</strong><br>
+        • Le yuan est peu demandé internationalement → la Chine peut le contrôler facilement.<br>
+        • Le dollar est tellement demandé que son taux de change est largement indépendant de la politique de la Fed.<br>
+        • Une crise de change peut renverser même une monnaie bien établie (plusieurs équilibres possibles).
+      </div>
+    </div>
+
+    <div class="summary-box">
+      <h3>📌 Résumé ultra-court</h3>
+      <p>Frenkel-Mussa : le change est purement monétaire. Trop de monnaie → dépréciation proportionnelle. Dornbusch : les prix s'ajustent lentement, donc le change sur-réagit à court terme (surajustement). Cela crée des effets réels transitoires et peut mener à des "guerres des monnaies". Les approches transactionnelles expliquent pourquoi certaines monnaies dominent : effet réseau.</p>
+    </div>
+    <div class="questions-box">
+      <h3>🎯 Questions de révision</h3>
+      <div class="q-item">Expliquez le mécanisme de Hume sous étalon or. Pourquoi les déficits commerciaux se corrigent-ils automatiquement ?</div>
+      <div class="q-item">Quelle est la différence fondamentale entre Frenkel-Mussa et Dornbusch ?</div>
+      <div class="q-item">Qu'est-ce que le "surajustement" du change chez Dornbusch ? Donnez une analogie.</div>
+      <div class="q-item">Qu'est-ce qu'une "guerre des monnaies" et pourquoi a-t-elle une limite naturelle ?</div>
+      <div class="q-item">Pourquoi, selon l'approche transactionnelle, le dollar résiste-t-il à la dépréciation malgré la quantité de monnaie émise par les USA ?</div>
+    </div>
+  </div>
+</div>
+
+<!-- FICHE BONUS : LEXIQUE -->
+<div class="card" style="animation-delay:0.45s">
+  <div class="card-header" style="background: linear-gradient(135deg,#2a0a2e,#5a2060); color:white;">
+    <div class="card-num">BONUS</div>
+    <div class="card-title-block">
+      <h2>Lexique essentiel</h2>
+      <div class="subtitle">Tous les termes clés en un coup d'œil</div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="two-col">
+      <div>
+        <div class="def-box"><div class="term">Seigneuriage</div><div class="def">Profit tiré de l'émission de monnaie (différence entre valeur faciale et coût de fabrication).</div></div>
+        <div class="def-box"><div class="term">Étalon or</div><div class="def">Système où les monnaies sont définies par un poids d'or fixe → changes fixes entre elles.</div></div>
+        <div class="def-box"><div class="term">Monnaie fiduciaire</div><div class="def">Monnaie basée uniquement sur la confiance (non convertible en métal). Notre système actuel.</div></div>
+        <div class="def-box"><div class="term">FMI</div><div class="def">Fonds Monétaire International. Prête aux pays en crise et impose des réformes budgétaires.</div></div>
+        <div class="def-box"><div class="term">BRI (BIS)</div><div class="def">Banque des Règlements Internationaux. Régule les banques au niveau mondial (accords de Bâle).</div></div>
+        <div class="def-box"><div class="term">ECU</div><div class="def">European Currency Unit : panier de monnaies européennes précurseur de l'euro (1979–1999).</div></div>
+        <div class="def-box"><div class="term">Currency board</div><div class="def">Caisse d'émission : la monnaie nationale est strictement adossée aux réserves en devises étrangères.</div></div>
+      </div>
+      <div>
+        <div class="def-box"><div class="term">Taux au certain</div><div class="def">Prix d'une unité de votre monnaie en devise étrangère. 1 € = 1,16 $.</div></div>
+        <div class="def-box"><div class="term">PPA</div><div class="def">Parité des Pouvoirs d'Achat : à l'équilibre, même bien = même prix partout (une fois converti).</div></div>
+        <div class="def-box"><div class="term">PTIC / PTINC</div><div class="def">Parité des Taux d'Intérêt Couverts / Non-Couverts. Les différences de taux déterminent les changes.</div></div>
+        <div class="def-box"><div class="term">Surajustement (Dornbusch)</div><div class="def">Le change dépasse son niveau d'équilibre à court terme avant d'y revenir progressivement.</div></div>
+        <div class="def-box"><div class="term">Eurodollars</div><div class="def">Dépôts en dollars détenus dans des banques hors USA (surtout UK). Ont contribué à l'effondrement de Bretton Woods.</div></div>
+        <div class="def-box"><div class="term">Subprimes</div><div class="def">Prêts hypothécaires risqués, titrisés et diffusés mondialement. Crise de 2007–2008.</div></div>
+        <div class="def-box"><div class="term">Triangle d'incompatibilité</div><div class="def">Impossible d'avoir simultanément change fixe + autonomie monétaire + libre circulation des capitaux.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<script>
+// Smooth scroll for nav links
+document.querySelectorAll('nav a').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      const y = target.getBoundingClientRect().top + window.scrollY - 80;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+    }
+  });
+});
+
+// Staggered animation on scroll
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.08 });
+
+document.querySelectorAll('.card').forEach((card, i) => {
+  card.style.opacity = '0';
+  card.style.transform = 'translateY(30px)';
+  card.style.transition = `opacity 0.5s ease ${i * 0.05}s, transform 0.5s ease ${i * 0.05}s`;
+  observer.observe(card);
+});
+</script>
+</body>
+</html>
